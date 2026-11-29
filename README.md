@@ -2,7 +2,7 @@
 
 [![RPM builds for EL8, EL9 and EL10](https://github.com/cloudox-org/systemd_exporter/actions/workflows/rpm-build.yml/badge.svg?branch=main)](https://github.com/cloudox-org/systemd_exporter/actions/workflows/rpm-build.yml)
 
-Systemd Exporter RPM builds for EL8,EL9 and EL10
+Systemd Exporter RPM builds for EL8, EL9 and EL10
 
 RPM repo available here:
 
